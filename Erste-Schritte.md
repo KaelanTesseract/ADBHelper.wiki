@@ -4,7 +4,7 @@
 
 ## Spiel vorbereiten
 
-1. Starte deinen Emulator oder schließe dein Handy an.
+1. Starte deinen Emulator oder schließe dein Handy an. Am besten funktioniert ADBHelper mit [MuMu Player](https://www.mumuplayer.com/installation/).
 2. Prüfe, dass ADB-Debugging (USB-Debugging) eingeschaltet ist. Bei MuMu Player ist es von Haus aus an.
 3. Stelle den Emulator auf **Hochformat** im Format **9:16**, zum Beispiel 1080 × 1920 oder 900 × 1600.
 4. Öffne AFK Journey und stelle die Spielsprache auf **Englisch**.

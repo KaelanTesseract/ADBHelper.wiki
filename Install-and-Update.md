@@ -5,7 +5,7 @@
 ## What you need
 
 - A Windows 11 or Windows 10 PC (64-bit).
-- An Android emulator or phone with AFK Journey. MuMu Player is found automatically.
+- An Android emulator or phone with AFK Journey. ADBHelper works best with **MuMu Player** ([download](https://www.mumuplayer.com/installation/)). It is found automatically.
 - AFK Journey in **portrait 9:16** and with the **English** game language. ADBHelper recognises the game by its English screens.
 
 You do not need administrator rights and you do not need Rust or any other tools.

@@ -4,7 +4,7 @@
 
 ## Prepare the game
 
-1. Start your emulator or connect your phone.
+1. Start your emulator or connect your phone. ADBHelper works best with [MuMu Player](https://www.mumuplayer.com/installation/).
 2. Make sure ADB debugging (USB debugging) is switched on. In MuMu Player it is on by default.
 3. Set the emulator to **portrait** with a **9:16** shape, for example 1080 × 1920 or 900 × 1600.
 4. Open AFK Journey and set the game language to **English**.

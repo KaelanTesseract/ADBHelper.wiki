@@ -6,7 +6,7 @@
 
 **[Deutsch → Startseite](Startseite)**
 
-ADBHelper plays the everyday parts of **AFK Journey** for you. It runs on your Windows PC and controls the game on an Android emulator or phone through ADB. You pick what it should do, press **Start**, and watch the counters go up.
+ADBHelper plays the everyday parts of **AFK Journey** for you. It runs on your Windows PC and controls the game on an Android emulator or phone through ADB. It works best with [MuMu Player](https://www.mumuplayer.com/installation/). You pick what it should do, press **Start**, and watch the counters go up.
 
 This guide describes **version 0.5.1**.
 
