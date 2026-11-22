@@ -1,0 +1,61 @@
+# Settings
+
+**[Deutsch → Einstellungen](Einstellungen)**
+
+Click **Settings** at the top right. Settings and your Daily routine are saved in `%APPDATA%\ADBHelper` and stay after updates.
+
+## Language
+
+Pick **English** or **Deutsch**. English is the default.
+
+### Add your own language
+
+1. Download [`en.ftl`](https://github.com/KaelanTesseract/ADBHelper/blob/main/locales/en.ftl).
+2. Translate the text after each `=`. Do not change the part before `=` or anything in `{ }`.
+3. Set `language-name` to the name of your language, for example `Français`.
+4. Save the file as `%APPDATA%\ADBHelper\languages\<code>.ftl`, for example `fr.ftl` or `pt_BR.ftl`.
+5. Restart ADBHelper. The language now shows up under **Language**.
+
+Texts that are missing in your file are shown in English.
+
+## Device connection
+
+| Button | What it does |
+| --- | --- |
+| **Find devices** | Looks for emulators and phones with ADB debugging. |
+| **Select device** | Picks the device ADBHelper should control. |
+| **Launch AFK Journey** | Starts the game on the device. |
+| **Close game** | Closes the game. |
+| **Back** | Sends the Android back button. |
+
+### ADB path
+
+ADBHelper finds ADB by itself in these places:
+
+1. the path in **ADB path** (or the environment variables `ADB_PATH` or `ADBUTILS_ADB_PATH`),
+2. `adb.exe` from the Windows `PATH`,
+3. a standard MuMuPlayer installation.
+
+For another emulator, enter the full path to its `adb.exe` and click **Apply path**. Leave the field empty to use ADB from `PATH`.
+
+MuMuPlayer is connected on `127.0.0.1:7555`. Set the environment variable `MUMU_ADB_PORT` if yours uses another port.
+
+## Log files
+
+ADBHelper writes one log file per day and keeps the last seven days. **Open log folder** shows them. Attach the file when you report a problem.
+
+## App updates
+
+- **Check for updates** looks for a new version now.
+- **Show update and patch notes** opens the notes of the new version.
+- **GitHub repository** opens the project page.
+
+See [Install and update](Install-and-Update#updates).
+
+## Install ADBHelper
+
+Only shown in the standalone EXE. See [Install and update](Install-and-Update#move-from-the-standalone-exe-to-the-installer).
+
+## Third-party notices and licenses
+
+Lists the open-source parts ADBHelper is built with.

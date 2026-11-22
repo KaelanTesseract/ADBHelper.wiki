@@ -1,0 +1,53 @@
+# Troubleshooting
+
+**[Deutsch → Hilfe bei Problemen](Hilfe-bei-Problemen)**
+
+## "No authorized ADB devices found"
+
+1. Check that the emulator is running and AFK Journey is open.
+2. Check that ADB debugging (USB debugging) is on.
+3. On a phone, tap **Allow** when it asks about USB debugging.
+4. In ADBHelper, click **Settings → Find devices** again.
+5. For an emulator other than MuMuPlayer, enter the path to its `adb.exe` under **ADB path**. See [Settings](Settings#adb-path).
+
+## "Select a connected device first"
+
+Open **Settings** and pick your device under **Select device**.
+
+## Windows says "Windows protected your PC"
+
+ADBHelper is not code-signed. Click **More info**, then **Run anyway**. Only do this for files from the [official release page](https://github.com/KaelanTesseract/ADBHelper/releases).
+
+## The action does not find the right screen
+
+- Set the game language to **English**.
+- Use **portrait 9:16**.
+- Close pop-ups or events that cover the screen, then start again.
+- Do not click in the emulator while ADBHelper runs.
+
+## "Insufficient diamonds" or a purchase was skipped
+
+ADBHelper only buys within your budget and only after confirming the price. Raise the budget in the [Daily routine](Daily-Routine#daily-purchases), or set it to 0 to switch the purchase off.
+
+## "The update signature is not valid"
+
+The download was damaged or does not come from the official release. Nothing was installed. Download ADBHelper again from the [release page](https://github.com/KaelanTesseract/ADBHelper/releases/latest).
+
+## The update cannot replace the file
+
+The standalone EXE needs a folder you can write to. Move it out of `C:\Program Files`, or use the installer.
+
+## "Automatic recovery failed after three game restarts"
+
+The game could not be brought back three times in a row. Check the emulator, restart it if needed, and start the action again.
+
+## Report a problem
+
+Open an [issue on GitHub](https://github.com/KaelanTesseract/ADBHelper/issues) and add:
+
+- the ADBHelper version, for example 0.5.0,
+- the action you ran,
+- your emulator or phone and its resolution,
+- the error message,
+- a screenshot of the game, if you can,
+- the log file of that day (**Settings → Log files → Open log folder**).

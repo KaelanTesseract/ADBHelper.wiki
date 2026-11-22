@@ -1,0 +1,53 @@
+# Hilfe bei Problemen
+
+**[English → Troubleshooting](Troubleshooting)**
+
+## „Keine autorisierten ADB-Geräte gefunden“
+
+1. Prüfe, ob der Emulator läuft und AFK Journey offen ist.
+2. Prüfe, ob ADB-Debugging (USB-Debugging) an ist.
+3. Tippe am Handy auf **Zulassen**, wenn es nach USB-Debugging fragt.
+4. Klicke in ADBHelper noch einmal auf **Einstellungen → Geräte suchen**.
+5. Für einen anderen Emulator als MuMuPlayer trägst du unter **ADB-Pfad** den Pfad zu seiner `adb.exe` ein. Siehe [Einstellungen](Einstellungen#adb-pfad).
+
+## „Bitte zuerst ein verbundenes Gerät auswählen“
+
+Öffne **Einstellungen** und wähle dein Gerät unter **Gerät auswählen**.
+
+## Windows meldet „Der Computer wurde durch Windows geschützt“
+
+ADBHelper hat keine Code-Signatur. Klicke auf **Weitere Informationen** und dann auf **Trotzdem ausführen**. Mach das nur bei Dateien von der [offiziellen Release-Seite](https://github.com/KaelanTesseract/ADBHelper/releases).
+
+## Die Aktion findet den richtigen Bildschirm nicht
+
+- Stelle die Spielsprache auf **Englisch**.
+- Nutze **Hochformat 9:16**.
+- Schließe Popups oder Events, die den Bildschirm verdecken, und starte neu.
+- Klicke nicht in den Emulator, während ADBHelper läuft.
+
+## „Zu wenige Diamanten“ oder ein Kauf wurde übersprungen
+
+ADBHelper kauft nur im Rahmen deines Budgets und erst, wenn der Preis sicher erkannt ist. Erhöhe das Budget unter [Routine einrichten](Routine-einrichten#käufe) oder setze es auf 0, um den Kauf abzuschalten.
+
+## „Die Signatur des Updates ist ungültig“
+
+Der Download war beschädigt oder stammt nicht vom offiziellen Release. Es wurde nichts installiert. Lade ADBHelper neu von der [Release-Seite](https://github.com/KaelanTesseract/ADBHelper/releases/latest).
+
+## Das Update kann die Datei nicht ersetzen
+
+Die einzelne EXE braucht einen Ordner, in dem du schreiben darfst. Verschiebe sie aus `C:\Programme` heraus oder nutze den Installer.
+
+## „Die automatische Wiederherstellung ist nach drei Spielneustarts fehlgeschlagen“
+
+Das Spiel ließ sich dreimal hintereinander nicht zurückholen. Prüfe den Emulator, starte ihn notfalls neu und starte die Aktion noch einmal.
+
+## Ein Problem melden
+
+Eröffne ein [Issue auf GitHub](https://github.com/KaelanTesseract/ADBHelper/issues) und gib an:
+
+- die ADBHelper-Version, zum Beispiel 0.5.0,
+- die Aktion, die lief,
+- deinen Emulator oder dein Handy und die Auflösung,
+- die Fehlermeldung,
+- wenn möglich ein Bildschirmfoto vom Spiel,
+- die Log-Datei des Tages (**Einstellungen → Log-Dateien → Log-Ordner öffnen**).
