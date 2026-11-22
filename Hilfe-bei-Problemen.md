@@ -5,10 +5,11 @@
 ## „Keine autorisierten ADB-Geräte gefunden“
 
 1. Prüfe, ob der Emulator läuft und AFK Journey offen ist. Starte MuMu Player, bevor du auf **Geräte suchen** klickst.
-2. Prüfe, ob ADB-Debugging (USB-Debugging) an ist.
-3. Tippe am Handy auf **Zulassen**, wenn es nach USB-Debugging fragt.
-4. Klicke in ADBHelper noch einmal auf **Einstellungen → Geräte suchen**.
-5. Für einen anderen Emulator als MuMu Player trägst du unter **ADB-Pfad** den Pfad zu seiner `adb.exe` ein. Siehe [Einstellungen](Einstellungen#adb-pfad).
+2. Prüfe, ob MuMu Player auf Laufwerk **A:** oder **B:** installiert ist. Dort läuft er nicht richtig. Installiere ihn neu auf `C:` oder einem anderen Laufwerk.
+3. Prüfe, ob ADB-Debugging (USB-Debugging) an ist.
+4. Tippe am Handy auf **Zulassen**, wenn es nach USB-Debugging fragt.
+5. Klicke in ADBHelper noch einmal auf **Einstellungen → Geräte suchen**.
+6. Für einen anderen Emulator als MuMu Player trägst du unter **ADB-Pfad** den Pfad zu seiner `adb.exe` ein. Siehe [Einstellungen](Einstellungen#adb-pfad).
 
 ## „Bitte zuerst ein verbundenes Gerät auswählen“
 
