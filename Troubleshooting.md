@@ -11,6 +11,17 @@
 5. In ADBHelper, click **Settings → Find devices** again.
 6. For an emulator other than MuMu Player, enter the path to its `adb.exe` under **ADB path**. See [Settings](Settings#adb-path).
 
+### What the log says
+
+After **Find devices**, open **Settings → Log files → Open log folder** and look at today's file:
+
+| Log line | What to do |
+| --- | --- |
+| *ADB: no adb found* | Start MuMu Player once, or enter the path to `adb.exe` (in MuMu Player's folder) under **ADB path**. |
+| *no MuMu Player port answered* | Start MuMu Player and wait until Android has loaded. Then click **Find devices** again. |
+| *… is offline* | Restart MuMu Player. If another program brings its own adb (for example another emulator or phone tool), close it. |
+| *… is not authorized* | Allow USB debugging in the emulator or on the phone. |
+
 ## "Select a connected device first"
 
 Open **Settings** and pick your device under **Select device**.
@@ -36,7 +47,7 @@ The download was damaged or does not come from the official release. Nothing was
 
 ## The update cannot replace the file
 
-The standalone EXE needs a folder you can write to. Move it out of `C:\Program Files`, or use the installer.
+An older standalone EXE needs a folder you can write to. Move it out of `C:\Program Files`, or use the installer.
 
 ## "Automatic recovery failed after three game restarts"
 
@@ -46,7 +57,7 @@ The game could not be brought back three times in a row. Check the emulator, res
 
 Open an [issue on GitHub](https://github.com/KaelanTesseract/ADBHelper/issues) and add:
 
-- the ADBHelper version, for example 0.5.1,
+- the ADBHelper version (**Settings → App updates**),
 - the action you ran,
 - your emulator or phone and its resolution,
 - the error message,

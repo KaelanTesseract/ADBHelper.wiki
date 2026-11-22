@@ -8,7 +8,9 @@
 
 ADBHelper erledigt die täglichen Aufgaben in **AFK Journey** für dich. Das Programm läuft auf deinem Windows-PC und steuert das Spiel über ADB auf einem Android-Emulator oder Handy. Am besten funktioniert es mit [MuMu Player](https://www.mumuplayer.com/installation/). Du wählst aus, was passieren soll, klickst auf **Starten** und siehst zu, wie die Zähler steigen.
 
-Dieses Handbuch beschreibt **Version 0.5.1**.
+Dieses Handbuch beschreibt **Version 0.5.3**.
+
+![ADBHelper-Dashboard](images/dashboard-de.png)
 
 ## So fängst du an
 

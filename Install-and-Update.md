@@ -11,7 +11,7 @@
 
 You do not need administrator rights and you do not need Rust or any other tools.
 
-## Install (recommended)
+## Install
 
 1. Open the [latest release](https://github.com/KaelanTesseract/ADBHelper/releases/latest).
 2. Download **ADBHelper-Setup-x64.exe**.
@@ -20,15 +20,11 @@ You do not need administrator rights and you do not need Rust or any other tools
 5. Follow the installer. It installs ADBHelper for your Windows user in `%LOCALAPPDATA%\Programs\ADBHelper` and adds a Start menu entry.
 6. Start ADBHelper from the Start menu.
 
-## Without installing
-
-1. Download **ADBHelper-Windows-x64.exe** from the same release page.
-2. Put it in a folder where you are allowed to write files, for example a folder in your Documents.
-3. Double-click it.
-
-This copy works the same way. Updates replace the file in its folder.
+ADBHelper is only offered as this installer. The release also contains **ADBHelper-Windows-x64.exe**. That file is for the built-in updater, please do not download it by hand.
 
 ## Move from the standalone EXE to the installer
+
+Older versions also came as a single EXE without installation. These copies keep updating. To switch to the installed version:
 
 1. In the standalone copy, open **Settings**.
 2. Under **Install ADBHelper**, click **Install now**. If an action is running, stop it first.

@@ -9,10 +9,12 @@ The **Daily** card runs a list of steps from top to bottom with one click. Each 
 1. Stop any running action. The routine can only be changed while nothing runs.
 2. Click the **gear button** on the **Daily** card.
 3. Pick a tab: **Rewards**, **Battles**, **Heroes**, or **Shop**. Each tab shows the **Available actions**.
-4. Drag an action into **Run in this order**, or click **Add to end**.
+4. Drag an action into **Run in this order**, or click its **+** button (**Add to end**).
 5. Change the order by dragging, or with **Up**, **Down** and **To end**. **Remove** takes a step out.
 6. Close the window. The routine is saved automatically.
 7. Click **Start** on the **Daily** card.
+
+![The Daily routine window](images/daily-editor-en.png)
 
 A new routine contains **AFK rewards** and **Free hourglasses**. New actions from updates are not added by themselves.
 
@@ -73,6 +75,8 @@ Purchases made earlier today count toward both limits. Put **Free hourglasses** 
 | **Invite Letter · Diamond budget** | Diamonds for Invite Letters. A 210-diamond Invite Letter needs a budget of at least 210. |
 | **Pal-Coins · Affinity** | Pal-Coins for affinity items. **Include full-price affinity items** also allows items without a discount. |
 | **Dream Fragments · Essences** | Dream Fragments for essences. |
+
+![Budgets for Diamond hourglasses and Emporium purchases](images/daily-shop-en.png)
 
 Each budget is the most that currency may cost per run. A budget of **0** skips that purchase.
 

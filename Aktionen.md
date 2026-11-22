@@ -21,10 +21,13 @@ Diese vier Aktionen nutzen die Teameinstellungen weiter unten.
 | --- | --- |
 | **Aktuelles Team zuerst versuchen** | Beginnt mit dem Team, das du im Spiel eingestellt hast. |
 | **Empfohlene Teams aus den Ranglisten übernehmen** | Nimmt Teams, mit denen andere Spieler die Stufe geschafft haben. |
+| **Empfohlene Teams** | Wie viele vorgeschlagene Teams höchstens versucht werden. |
 | **Manuelle Teams überspringen** | Nutzt nur die automatischen Vorschläge. Ohne Haken kommen danach die manuellen Teams dran. |
 | **Versuche pro Team** | Wie oft jedes Team versucht wird, bevor das nächste drankommt. |
 
 Gesperrte Teams werden übersprungen. Gold wird nie ausgegeben.
+
+![Einstellungen von AFK Stages](images/action-settings-de.png)
 
 ## Kämpfe mit deinem Team aus dem Spiel
 

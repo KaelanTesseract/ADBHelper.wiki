@@ -9,10 +9,12 @@ Die Kachel **Daily** führt mit einem Klick eine Liste von Schritten von oben na
 1. Beende eine laufende Aktion. Die Routine lässt sich nur ändern, wenn nichts läuft.
 2. Klicke auf das **Zahnrad** der Kachel **Daily**.
 3. Wähle einen Reiter: **Belohnungen**, **Kämpfe**, **Helden** oder **Shop**. Jeder Reiter zeigt die **Verfügbaren Aktionen**.
-4. Ziehe eine Aktion nach **In dieser Reihenfolge ausführen** oder klicke auf **Ans Ende hinzufügen**.
+4. Ziehe eine Aktion nach **In dieser Reihenfolge ausführen** oder klicke auf ihr **+** (**Ans Ende hinzufügen**).
 5. Ändere die Reihenfolge per Ziehen oder mit **Hoch**, **Runter** und **Ans Ende**. **Entfernen** nimmt einen Schritt heraus.
 6. Schließe das Fenster. Die Routine wird automatisch gespeichert.
 7. Klicke auf der Kachel **Daily** auf **Starten**.
+
+![Das Fenster Daily-Routine](images/daily-editor-de.png)
 
 Eine neue Routine enthält **AFK-Belohnungen** und **Kostenlose Sanduhren**. Neue Aktionen aus Updates kommen nicht von selbst hinzu.
 
@@ -73,6 +75,8 @@ Heutige Käufe zählen zu beiden Grenzen. Setze **Kostenlose Sanduhren** davor, 
 | **Invite Letter · Diamantenbudget** | Diamanten für Invite Letters. Ein Invite Letter für 210 Diamanten braucht ein Budget von mindestens 210. |
 | **Pal-Coins · Affinität** | Pal-Coins für Affinitätsartikel. **Auch Affinitätsartikel zum Vollpreis** erlaubt auch Artikel ohne Rabatt. |
 | **Traumfragmente · Essenzen** | Traumfragmente für Essenzen. |
+
+![Budgets für Diamanten-Sanduhren und Emporium-Einkäufe](images/daily-shop-de.png)
 
 Jedes Budget ist der Höchstbetrag dieser Währung pro Lauf. Ein Budget von **0** überspringt den Kauf.
 

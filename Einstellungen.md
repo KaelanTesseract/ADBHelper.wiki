@@ -4,6 +4,10 @@
 
 Klicke oben rechts auf **Einstellungen**. Einstellungen und Daily-Routine liegen in `%APPDATA%\ADBHelper` und bleiben bei Updates erhalten.
 
+![Die Seite Einstellungen](images/settings-de.png)
+
+Im Bereich **App-Updates** steht auch deine ADBHelper-Version.
+
 ## Sprache
 
 Wähle **English** oder **Deutsch**. Voreingestellt ist Englisch.
@@ -34,11 +38,13 @@ ADBHelper sucht ADB selbst an diesen Stellen:
 
 1. im Feld **ADB-Pfad** (oder in den Umgebungsvariablen `ADB_PATH` oder `ADBUTILS_ADB_PATH`),
 2. `adb.exe` im Windows-`PATH`,
-3. bei MuMu Player, in jeder Version und auf jedem Laufwerk. ADBHelper liest den Installationsordner aus Windows und durchsucht zusätzlich die Netease-Ordner. Die Suche läuft bei jedem Start, darum findet es MuMu Player auch nach einem Update oder Umzug.
+3. bei MuMu Player, in jeder Version und auf jedem Laufwerk, auch ältere Versionen wie MuMuPlayer 6 (installiert als `Nemu`). ADBHelper liest den Installationsordner aus Windows und durchsucht zusätzlich die Netease-Ordner. Die Suche läuft bei jedem Start, darum findet es MuMu Player auch nach einem Update oder Umzug.
 
 Für einen anderen Emulator trägst du den vollständigen Pfad zu seiner `adb.exe` ein und klickst auf **Pfad übernehmen**. Lass das Feld leer, um ADB aus dem `PATH` zu nutzen.
 
 Bei MuMu Player probiert ADBHelper die Ports 7555, 16384, 16416, 16448, 16480 und 5555. Mit der Umgebungsvariable `MUMU_ADB_PORT` probiert es deinen eigenen Port zuerst.
+
+Jedes **Geräte suchen** schreibt ins Log, welches adb genutzt wird, welcher MuMu-Player-Port antwortet und warum ein Gerät noch nicht nutzbar ist. Siehe [Hilfe bei Problemen](Hilfe-bei-Problemen#keine-autorisierten-adb-geräte-gefunden).
 
 ## Log-Dateien
 
@@ -54,7 +60,7 @@ Siehe [Installation und Updates](Installation-und-Updates#updates).
 
 ## ADBHelper installieren
 
-Erscheint nur in der einzelnen EXE. Siehe [Installation und Updates](Installation-und-Updates#von-der-einzelnen-exe-zur-installation-wechseln).
+Erscheint nur in älteren Kopien ohne Installation. Siehe [Installation und Updates](Installation-und-Updates#von-der-einzelnen-exe-zur-installation-wechseln).
 
 ## Hinweise und Lizenzen Dritter
 

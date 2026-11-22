@@ -2,23 +2,29 @@
 
 **[English → Fishing](Fishing)**
 
-> **Angeln ist noch in Arbeit.** Die Aktion kann vorzeitig anhalten, einen Fang verpassen oder das Spiel auf der Karte oder im Minispiel stehen lassen. Behalte den Emulator im Blick und drücke **Stop**, wenn etwas falsch aussieht.
+**Angeln** befischt jede Stelle, die noch Versuche hat, auf allen freigeschalteten Karten. Du kannst es irgendwo in der Spielwelt starten.
+
+> **Angeln ist noch eine Vorschau.** ADBHelper fragt vor dem Start nach. Behalte den Emulator im Blick und drücke **Stop**, wenn etwas falsch aussieht.
 
 ## So geht's
 
-1. Geh in eine Region, in der Angeln freigeschaltet ist und die Angelstellen hat.
+1. Stell dich irgendwo in die Spielwelt.
 2. Klicke auf der Kachel **Angeln** auf **Starten**.
-3. ADBHelper zeigt den Hinweis oben. Klicke auf **Trotzdem starten** oder **Abbrechen**.
-4. ADBHelper öffnet die Karte der Region, wählt eine Angelstelle mit freien Versuchen und läuft hin.
-5. Es wirft aus, hakt den Fisch an und spielt das Minispiel.
-6. Hat eine Stelle keine Versuche mehr, sucht es auf der Karte die nächste.
+3. ADBHelper zeigt den Hinweis. Klicke auf **Trotzdem starten** oder **Abbrechen**.
+4. Der Zähler **GEFANGEN** steigt. Die Aktion endet von selbst, wenn keine Stelle mehr Versuche hat.
 
-Du kannst auch starten, wenn schon ein normaler Angelbildschirm offen ist.
+## Was passiert
 
-Die Kachel zählt, wie viele Fische **GEFANGEN** wurden.
+1. **Karten absuchen.** ADBHelper öffnet die Weltkarte und geht jeden freigeschalteten Reiter der Kartenleiste durch. Gesperrte Karten werden übersprungen. Es zoomt heraus und sucht Ansicht für Ansicht nach Angelstellen.
+2. **Zu jeder Stelle laufen.** Es öffnet eine Stelle und lässt deine Figur hinlaufen. Öffnet das Spiel beim Ankommen das Angeln, übernimmt ADBHelper sofort.
+3. **Angeln.** Es wirft aus, tippt beim Anbiss, wenn der Zeiger die **Mitte** des Zeitbalkens erreicht (die beste Chance auf größere Fische), und hält die Leine beim Ziehen.
+4. **Von selbst aufhören**, wenn keine Stelle mehr Versuche hat.
 
-## Grenzen
+Stehst du beim Start schon an einer Stelle oder ist der Angelbildschirm offen, kommt diese Stelle zuerst dran.
 
-- Es wird nur die Karte der aktuellen Region genutzt.
+## Gut zu wissen
+
+- Beißt lange nichts, verlässt ADBHelper die Stelle und geht zur nächsten.
+- Ist eine Stelle nicht erreichbar, wird der Rest dieser Karte in diesem Lauf übersprungen. Die Schlussmeldung sagt dann, dass Stellen oder Karten übersprungen wurden.
+- ADBHelper beobachtet den Bildschirm über einen Live-Stream, um schnell zu reagieren. Startet der Stream nicht, angelt es mit langsameren Screenshots weiter.
 - Der Emulator muss im Hochformat 9:16 laufen.
-- Erreicht die Spielfigur eine Stelle nicht, hält die Aktion an.

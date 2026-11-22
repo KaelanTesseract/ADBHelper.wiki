@@ -21,10 +21,13 @@ These four actions use the team settings below.
 | --- | --- |
 | **Try the current team first** | Starts with the team you have set in the game. |
 | **Copy recommended teams from the leaderboards** | Takes team suggestions that other players used to clear the stage. |
+| **Recommended teams** | How many suggested teams are tried at most. |
 | **Skip manual teams** | Only uses automatic suggestions. Without the tick, manual teams are tried after them. |
 | **Attempts per team** | How often each team is tried before the next one. |
 
 Locked teams are skipped. Gold is never spent.
+
+![Settings of AFK Stages](images/action-settings-en.png)
 
 ## Battle actions with your in-game team
 

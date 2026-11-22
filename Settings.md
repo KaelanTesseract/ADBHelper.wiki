@@ -4,6 +4,10 @@
 
 Click **Settings** at the top right. Settings and your Daily routine are saved in `%APPDATA%\ADBHelper` and stay after updates.
 
+![The Settings page](images/settings-en.png)
+
+The **App updates** section also shows your ADBHelper version.
+
 ## Language
 
 Pick **English** or **Deutsch**. English is the default.
@@ -34,11 +38,13 @@ ADBHelper finds ADB by itself in these places:
 
 1. the path in **ADB path** (or the environment variables `ADB_PATH` or `ADBUTILS_ADB_PATH`),
 2. `adb.exe` from the Windows `PATH`,
-3. MuMu Player, in any version and on any drive. ADBHelper reads its install folder from Windows and also searches the Netease folders. The search runs at every start, so it follows MuMu Player after an update or a move.
+3. MuMu Player, in any version and on any drive, including older versions such as MuMuPlayer 6 (installed as `Nemu`). ADBHelper reads its install folder from Windows and also searches the Netease folders. The search runs at every start, so it follows MuMu Player after an update or a move.
 
 For another emulator, enter the full path to its `adb.exe` and click **Apply path**. Leave the field empty to use ADB from `PATH`.
 
 For MuMu Player, ADBHelper tries the ports 7555, 16384, 16416, 16448, 16480 and 5555. Set the environment variable `MUMU_ADB_PORT` to try your own port first.
+
+Every **Find devices** writes to the log which adb is used, which MuMu Player port answered, and why a device cannot be used yet. See [Troubleshooting](Troubleshooting#no-authorized-adb-devices-found).
 
 ## Log files
 
@@ -54,7 +60,7 @@ See [Install and update](Install-and-Update#updates).
 
 ## Install ADBHelper
 
-Only shown in the standalone EXE. See [Install and update](Install-and-Update#move-from-the-standalone-exe-to-the-installer).
+Only shown in older standalone copies. See [Install and update](Install-and-Update#move-from-the-standalone-exe-to-the-installer).
 
 ## Third-party notices and licenses
 

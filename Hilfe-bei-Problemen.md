@@ -11,6 +11,17 @@
 5. Klicke in ADBHelper noch einmal auf **Einstellungen → Geräte suchen**.
 6. Für einen anderen Emulator als MuMu Player trägst du unter **ADB-Pfad** den Pfad zu seiner `adb.exe` ein. Siehe [Einstellungen](Einstellungen#adb-pfad).
 
+### Was im Log steht
+
+Öffne nach **Geräte suchen** die Log-Datei von heute (**Einstellungen → Log-Dateien → Log-Ordner öffnen**):
+
+| Log-Zeile | Was du tun kannst |
+| --- | --- |
+| *ADB: kein adb gefunden* | Starte MuMu Player einmal oder trage unter **ADB-Pfad** den Pfad zur `adb.exe` (im Ordner von MuMu Player) ein. |
+| *kein MuMu-Player-Port antwortet* | Starte MuMu Player und warte, bis Android geladen ist. Klicke dann noch einmal auf **Geräte suchen**. |
+| *… ist offline* | Starte MuMu Player neu. Bringt ein anderes Programm ein eigenes adb mit (zum Beispiel ein anderer Emulator oder ein Handy-Werkzeug), schließe es. |
+| *… ist nicht autorisiert* | Erlaube USB-Debugging im Emulator oder am Handy. |
+
 ## „Bitte zuerst ein verbundenes Gerät auswählen“
 
 Öffne **Einstellungen** und wähle dein Gerät unter **Gerät auswählen**.
@@ -36,7 +47,7 @@ Der Download war beschädigt oder stammt nicht vom offiziellen Release. Es wurde
 
 ## Das Update kann die Datei nicht ersetzen
 
-Die einzelne EXE braucht einen Ordner, in dem du schreiben darfst. Verschiebe sie aus `C:\Programme` heraus oder nutze den Installer.
+Eine ältere einzelne EXE braucht einen Ordner, in dem du schreiben darfst. Verschiebe sie aus `C:\Programme` heraus oder nutze den Installer.
 
 ## „Die automatische Wiederherstellung ist nach drei Spielneustarts fehlgeschlagen“
 
@@ -46,7 +57,7 @@ Das Spiel ließ sich dreimal hintereinander nicht zurückholen. Prüfe den Emula
 
 Eröffne ein [Issue auf GitHub](https://github.com/KaelanTesseract/ADBHelper/issues) und gib an:
 
-- die ADBHelper-Version, zum Beispiel 0.5.1,
+- die ADBHelper-Version (**Einstellungen → App-Updates**),
 - die Aktion, die lief,
 - deinen Emulator oder dein Handy und die Auflösung,
 - die Fehlermeldung,
