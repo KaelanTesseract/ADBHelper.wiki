@@ -5,7 +5,7 @@
 ## Prepare the game
 
 1. Start your emulator or connect your phone.
-2. Make sure ADB debugging (USB debugging) is switched on. In MuMuPlayer it is on by default.
+2. Make sure ADB debugging (USB debugging) is switched on. In MuMu Player it is on by default.
 3. Set the emulator to **portrait** with a **9:16** shape, for example 1080 × 1920 or 900 × 1600.
 4. Open AFK Journey and set the game language to **English**.
 
@@ -19,7 +19,7 @@ Other resolutions with the same 9:16 shape work too. ADBHelper scales every scre
 4. Pick your device under **Select device**. The status shows **CONNECTED** with the device name.
 5. If your phone asks "Allow USB debugging?", tap **Allow**.
 
-MuMuPlayer is connected automatically on `127.0.0.1:7555`. For other emulators see [Settings → ADB path](Settings#adb-path).
+ADBHelper finds MuMu Player by itself, in any version and install folder, and tries all its usual ports. For other emulators see [Settings → ADB path](Settings#adb-path).
 
 ## Run your first action
 

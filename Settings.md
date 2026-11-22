@@ -34,11 +34,11 @@ ADBHelper finds ADB by itself in these places:
 
 1. the path in **ADB path** (or the environment variables `ADB_PATH` or `ADBUTILS_ADB_PATH`),
 2. `adb.exe` from the Windows `PATH`,
-3. a standard MuMuPlayer installation.
+3. MuMu Player, in any version and on any drive. ADBHelper reads its install folder from Windows and also searches the Netease folders. The search runs at every start, so it follows MuMu Player after an update or a move.
 
 For another emulator, enter the full path to its `adb.exe` and click **Apply path**. Leave the field empty to use ADB from `PATH`.
 
-MuMuPlayer is connected on `127.0.0.1:7555`. Set the environment variable `MUMU_ADB_PORT` if yours uses another port.
+For MuMu Player, ADBHelper tries the ports 7555, 16384, 16416, 16448, 16480 and 5555. Set the environment variable `MUMU_ADB_PORT` to try your own port first.
 
 ## Log files
 

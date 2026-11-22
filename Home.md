@@ -8,7 +8,7 @@
 
 ADBHelper plays the everyday parts of **AFK Journey** for you. It runs on your Windows PC and controls the game on an Android emulator or phone through ADB. You pick what it should do, press **Start**, and watch the counters go up.
 
-This guide describes **version 0.5.0**.
+This guide describes **version 0.5.1**.
 
 ## Where to start
 

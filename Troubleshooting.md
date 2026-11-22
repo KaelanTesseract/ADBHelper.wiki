@@ -4,11 +4,11 @@
 
 ## "No authorized ADB devices found"
 
-1. Check that the emulator is running and AFK Journey is open.
+1. Check that the emulator is running and AFK Journey is open. Start MuMu Player before you click **Find devices**.
 2. Check that ADB debugging (USB debugging) is on.
 3. On a phone, tap **Allow** when it asks about USB debugging.
 4. In ADBHelper, click **Settings → Find devices** again.
-5. For an emulator other than MuMuPlayer, enter the path to its `adb.exe` under **ADB path**. See [Settings](Settings#adb-path).
+5. For an emulator other than MuMu Player, enter the path to its `adb.exe` under **ADB path**. See [Settings](Settings#adb-path).
 
 ## "Select a connected device first"
 
@@ -45,7 +45,7 @@ The game could not be brought back three times in a row. Check the emulator, res
 
 Open an [issue on GitHub](https://github.com/KaelanTesseract/ADBHelper/issues) and add:
 
-- the ADBHelper version, for example 0.5.0,
+- the ADBHelper version, for example 0.5.1,
 - the action you ran,
 - your emulator or phone and its resolution,
 - the error message,

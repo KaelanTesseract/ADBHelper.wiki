@@ -5,7 +5,7 @@
 ## Was du brauchst
 
 - Einen PC mit Windows 11 oder Windows 10 (64 Bit).
-- Einen Android-Emulator oder ein Handy mit AFK Journey. MuMuPlayer wird automatisch gefunden.
+- Einen Android-Emulator oder ein Handy mit AFK Journey. MuMu Player wird automatisch gefunden.
 - AFK Journey im **Hochformat 9:16** und mit **englischer** Spielsprache. ADBHelper erkennt das Spiel an den englischen Bildschirmen.
 
 Du brauchst keine Administratorrechte und weder Rust noch andere Werkzeuge.
