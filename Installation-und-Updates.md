@@ -39,6 +39,7 @@ Deine Einstellungen und deine Daily-Routine bleiben erhalten.
 - Ein grünes Symbol neben **Einstellungen** zeigt ein Update an. Ein Klick darauf öffnet die Patchnotes.
 - Klicke auf **Herunterladen und installieren**. Läuft gerade eine Aktion, wartet das Update, bis sie fertig ist.
 - ADBHelper prüft den Download und startet von selbst neu.
+- Jedes Update bringt außerdem das passende signierte Bilderpaket mit Heldenporträts, Symbolen und den Bildern für den Comp Builder. ADBHelper lädt keine Bilder von anderen Webseiten.
 
 Von Hand prüfen: **Einstellungen → App-Updates → Auf Updates prüfen**.
 
@@ -60,4 +61,4 @@ minisign -Vm ADBHelper-Setup-x64.exe -p minisign.pub
 1. Öffne **Windows-Einstellungen → Apps → Installierte Apps**.
 2. Suche **ADBHelper** und klicke auf **Deinstallieren**.
 
-Deine Einstellungen und die Daily-Routine bleiben in `%APPDATA%\ADBHelper`. Installierst du später neu, sind sie noch da. Lösche den Ordner, wenn du alles entfernen willst.
+Deine Einstellungen, die Daily-Routine, die Daten der Hero Box und deine Comp-Builder-Teams bleiben in `%APPDATA%\ADBHelper`. Installierst du später neu, sind sie noch da. Lösche den Ordner, wenn du alles entfernen willst.

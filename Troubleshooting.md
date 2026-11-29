@@ -53,6 +53,14 @@ An older standalone EXE needs a folder you can write to. Move it out of `C:\Prog
 
 The game could not be brought back three times in a row. Check the emulator, restart it if needed, and start the action again.
 
+## Hero portraits or Comp Builder pictures are missing
+
+Open the **Hero Box** and click **Load pictures**. ADBHelper loads the signed picture package of your version from its GitHub release. If it says the signature or checksum does not match, nothing was changed; try again later or install the latest release.
+
+## A hero is listed under "Not recognized"
+
+ADBHelper did not guess the name. Assign the hero once in the [Hero Box](Hero-Box-and-Hero-Database#heroes-that-were-not-recognized); later scans recognize it.
+
 ## Report a problem
 
 Open an [issue on GitHub](https://github.com/KaelanTesseract/ADBHelper/issues) and add:

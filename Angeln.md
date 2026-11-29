@@ -2,13 +2,13 @@
 
 **[English → Fishing](Fishing)**
 
-**Angeln** befischt jede Stelle, die noch Versuche hat, auf allen freigeschalteten Karten. Du kannst es irgendwo in der Spielwelt starten.
+**Angeln** befischt jede Stelle, die noch Versuche hat, auf allen freigeschalteten Karten. Du kannst es irgendwo in der Spielwelt starten, auch in deinem Homestead.
 
 > **Angeln ist noch eine Vorschau.** ADBHelper fragt vor dem Start nach. Behalte den Emulator im Blick und drücke **Stop**, wenn etwas falsch aussieht.
 
 ## So geht's
 
-1. Stell dich irgendwo in die Spielwelt.
+1. Stell dich irgendwo in die Spielwelt oder in dein Homestead. Vom Homestead aus tippt ADBHelper zuerst auf **World** und wartet, bis die Welt geladen ist.
 2. Klicke auf der Kachel **Angeln** auf **Starten**.
 3. ADBHelper zeigt den Hinweis. Klicke auf **Trotzdem starten** oder **Abbrechen**.
 4. Der Zähler **GEFANGEN** steigt. Die Aktion endet von selbst, wenn keine Stelle mehr Versuche hat.
@@ -24,6 +24,7 @@ Stehst du beim Start schon an einer Stelle oder ist der Angelbildschirm offen, k
 
 ## Gut zu wissen
 
+- Jede Stelle wird mit voller Geschwindigkeit befischt, etwa 20 Bilder pro Sekunde.
 - Beißt lange nichts, verlässt ADBHelper die Stelle und geht zur nächsten.
 - Ist eine Stelle nicht erreichbar, wird der Rest dieser Karte in diesem Lauf übersprungen. Die Schlussmeldung sagt dann, dass Stellen oder Karten übersprungen wurden.
 - ADBHelper beobachtet den Bildschirm über einen Live-Stream, um schnell zu reagieren. Startet der Stream nicht, angelt es mit langsameren Screenshots weiter.

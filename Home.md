@@ -6,9 +6,9 @@
 
 **[Deutsch → Startseite](Startseite)**
 
-ADBHelper plays the everyday parts of **AFK Journey** for you. It runs on your Windows PC and controls the game on an Android emulator or phone through ADB. It works best with [MuMu Player](https://www.mumuplayer.com/installation/). You pick what it should do, press **Start**, and watch the counters go up.
+ADBHelper plays the everyday parts of **AFK Journey** for you. It runs on your Windows PC and controls the game on an Android emulator or phone through ADB. It works best with [MuMu Player](https://www.mumuplayer.com/installation/). You pick what it should do, press **Start**, and watch the counters go up. Besides that, it shows your heroes in the **Hero Box** and helps you plan teams in the **Comp Builder**.
 
-This guide describes **version 0.5.3**.
+This guide describes **version 0.7.1**.
 
 ![ADBHelper dashboard](images/dashboard-en.png)
 
@@ -21,10 +21,12 @@ This guide describes **version 0.5.3**.
 
 ## More pages
 
+- [Hero Box and hero database](Hero-Box-and-Hero-Database): all your heroes with ascension and EX weapon, as a picture for Discord.
+- [Comp Builder](Comp-Builder): plan arena and Dream Realm teams and share them as a picture.
 - [Scanners](Scanners): export your heroes for AFKJ Tracker and your guild data for AFKJ Guild Manager.
 - [Fishing](Fishing): the fishing preview.
 - [Progress and recovery](Progress-and-Recovery): counters, charts, and what happens when something goes wrong.
-- [Settings](Settings): device, ADB path, language, log files, updates.
+- [Settings](Settings): device, ADB path, language, log files, hero database, updates.
 - [Troubleshooting](Troubleshooting): common problems and how to report a bug.
 
 ## What ADBHelper will not do

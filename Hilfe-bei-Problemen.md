@@ -53,6 +53,14 @@ Eine ältere einzelne EXE braucht einen Ordner, in dem du schreiben darfst. Vers
 
 Das Spiel ließ sich dreimal hintereinander nicht zurückholen. Prüfe den Emulator, starte ihn notfalls neu und starte die Aktion noch einmal.
 
+## Heldenporträts oder Bilder im Comp Builder fehlen
+
+Öffne die **Hero Box** und klicke auf **Bilder laden**. ADBHelper lädt das signierte Bilderpaket deiner Version aus ihrem GitHub-Release. Meldet es, dass Signatur oder Prüfsumme nicht passen, wurde nichts verändert; versuche es später noch einmal oder installiere das neueste Release.
+
+## Ein Held steht unter „Nicht erkannt“
+
+ADBHelper hat den Namen nicht geraten. Ordne den Helden einmal in der [Hero Box](Hero-Box-und-Heldendatenbank#nicht-erkannte-helden) zu; spätere Scans erkennen ihn dann.
+
 ## Ein Problem melden
 
 Eröffne ein [Issue auf GitHub](https://github.com/KaelanTesseract/ADBHelper/issues) und gib an:

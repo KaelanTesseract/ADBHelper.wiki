@@ -6,9 +6,9 @@
 
 **[English → Home](Home)**
 
-ADBHelper erledigt die täglichen Aufgaben in **AFK Journey** für dich. Das Programm läuft auf deinem Windows-PC und steuert das Spiel über ADB auf einem Android-Emulator oder Handy. Am besten funktioniert es mit [MuMu Player](https://www.mumuplayer.com/installation/). Du wählst aus, was passieren soll, klickst auf **Starten** und siehst zu, wie die Zähler steigen.
+ADBHelper erledigt die täglichen Aufgaben in **AFK Journey** für dich. Das Programm läuft auf deinem Windows-PC und steuert das Spiel über ADB auf einem Android-Emulator oder Handy. Am besten funktioniert es mit [MuMu Player](https://www.mumuplayer.com/installation/). Du wählst aus, was passieren soll, klickst auf **Starten** und siehst zu, wie die Zähler steigen. Außerdem zeigt es deine Helden in der **Hero Box** und hilft dir im **Comp Builder**, Teams zu planen.
 
-Dieses Handbuch beschreibt **Version 0.5.3**.
+Dieses Handbuch beschreibt **Version 0.7.1**.
 
 ![ADBHelper-Dashboard](images/dashboard-de.png)
 
@@ -21,10 +21,12 @@ Dieses Handbuch beschreibt **Version 0.5.3**.
 
 ## Weitere Seiten
 
+- [Hero Box und Heldendatenbank](Hero-Box-und-Heldendatenbank): alle deine Helden mit Aufstieg und EX-Waffe, als Bild für Discord.
+- [Comp Builder: Teams planen](Comp-Builder-Teams-planen): Teams für Arena und Dream Realm planen und als Bild teilen.
 - [Scanner](Scanner): Helden für AFKJ Tracker und Gildendaten für AFKJ Guild Manager exportieren.
 - [Angeln](Angeln): die Vorschau der Angel-Aktion.
 - [Fortschritt und Neustart](Fortschritt-und-Neustart): Zähler, Diagramme und was passiert, wenn etwas schiefgeht.
-- [Einstellungen](Einstellungen): Gerät, ADB-Pfad, Sprache, Log-Dateien, Updates.
+- [Einstellungen](Einstellungen): Gerät, ADB-Pfad, Sprache, Log-Dateien, Heldendatenbank, Updates.
 - [Hilfe bei Problemen](Hilfe-bei-Problemen): häufige Probleme und wie du einen Fehler meldest.
 
 ## Was ADBHelper nicht tut

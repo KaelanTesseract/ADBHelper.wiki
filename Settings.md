@@ -2,7 +2,7 @@
 
 **[Deutsch → Einstellungen](Einstellungen)**
 
-Click **Settings** at the top right. Settings and your Daily routine are saved in `%APPDATA%\ADBHelper` and stay after updates.
+Click **Settings** at the top right. Your action settings, the Daily routine and the language are saved in `%APPDATA%\ADBHelper` and stay after restarts and updates.
 
 ![The Settings page](images/settings-en.png)
 
@@ -49,6 +49,10 @@ Every **Find devices** writes to the log which adb is used, which MuMu Player po
 ## Log files
 
 ADBHelper writes one log file per day and keeps the last seven days. **Open log folder** shows them. Attach the file when you report a problem.
+
+## Hero database
+
+**Scan hero database** reads the stats of every hero you own into `heroes.json`. See [Hero Box and hero database](Hero-Box-and-Hero-Database#hero-database).
 
 ## App updates
 

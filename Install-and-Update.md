@@ -39,6 +39,7 @@ Your settings and your Daily routine stay as they are.
 - A green icon next to **Settings** shows that an update is ready. Click it to read the patch notes.
 - Click **Download and install**. If an action is running, the update waits until it is done.
 - ADBHelper checks the download and restarts by itself.
+- Each update also brings the matching signed picture package with hero portraits, symbols and Comp Builder pictures. ADBHelper does not load pictures from other websites.
 
 To check by hand: **Settings → App updates → Check for updates**.
 
@@ -60,4 +61,4 @@ minisign -Vm ADBHelper-Setup-x64.exe -p minisign.pub
 1. Open **Windows Settings → Apps → Installed apps**.
 2. Find **ADBHelper** and click **Uninstall**.
 
-Your settings and Daily routine stay in `%APPDATA%\ADBHelper`. If you install again later, they are still there. Delete that folder if you want to remove everything.
+Your settings, Daily routine, Hero Box data and Comp Builder teams stay in `%APPDATA%\ADBHelper`. If you install again later, they are still there. Delete that folder if you want to remove everything.

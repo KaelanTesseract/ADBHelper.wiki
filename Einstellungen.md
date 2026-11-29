@@ -2,7 +2,7 @@
 
 **[English → Settings](Settings)**
 
-Klicke oben rechts auf **Einstellungen**. Einstellungen und Daily-Routine liegen in `%APPDATA%\ADBHelper` und bleiben bei Updates erhalten.
+Klicke oben rechts auf **Einstellungen**. Aktionseinstellungen, Daily-Routine und Sprache liegen in `%APPDATA%\ADBHelper` und bleiben bei Neustarts und Updates erhalten.
 
 ![Die Seite Einstellungen](images/settings-de.png)
 
@@ -49,6 +49,10 @@ Jedes **Geräte suchen** schreibt ins Log, welches adb genutzt wird, welcher MuM
 ## Log-Dateien
 
 ADBHelper schreibt pro Tag eine Log-Datei und behält die letzten sieben Tage. **Log-Ordner öffnen** zeigt sie. Häng die Datei an, wenn du ein Problem meldest.
+
+## Heldendatenbank
+
+**Heldendatenbank scannen** liest die Werte aller eigenen Helden in `heroes.json`. Siehe [Hero Box und Heldendatenbank](Hero-Box-und-Heldendatenbank#heldendatenbank).
 
 ## App-Updates
 
