@@ -2,7 +2,9 @@
 
 **[Deutsch → Hero Box und Heldendatenbank](Hero-Box-und-Heldendatenbank)**
 
-The **Hero Box** tab next to **Settings** shows all your heroes with portrait, ascension (left), name and EX weapon level (right). You can turn it into a picture for Discord.
+The **Hero Box** tab next to **Dashboard** shows all your heroes with portrait, ascension (left), name and EX weapon level (right). You can turn it into a picture for Discord.
+
+![The Hero Box tab](images/hero-box-en.png)
 
 ## Fill the Hero Box
 

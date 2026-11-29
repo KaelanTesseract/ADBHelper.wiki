@@ -2,7 +2,9 @@
 
 **[English → Hero Box and hero database](Hero-Box-and-Hero-Database)**
 
-Der Reiter **Hero Box** neben **Einstellungen** zeigt alle deine Helden mit Porträt, Aufstieg (links), Name und EX-Waffen-Stufe (rechts). Daraus kannst du ein Bild für Discord machen.
+Der Reiter **Hero Box** neben **Dashboard** zeigt alle deine Helden mit Porträt, Aufstieg (links), Name und EX-Waffen-Stufe (rechts). Daraus kannst du ein Bild für Discord machen.
+
+![Der Reiter Hero Box](images/hero-box-de.png)
 
 ## Hero Box füllen
 

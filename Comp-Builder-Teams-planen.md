@@ -4,15 +4,20 @@
 
 Im Reiter **Comp Builder** planst du Teams für Arena und Dream Realm direkt in ADBHelper. Setze Helden und Artefakte aufs Spielfeld, gib jedem Team einen Namen, einen Kommentar und einen Boss und teile es als Bild. Dafür brauchst du weder das Spiel noch den Emulator.
 
+Die Heldenliste kommt aus der [Heldendatenbank](Hero-Box-und-Heldendatenbank#heldendatenbank). Scanne sie einmal in den **Einstellungen**, dann stehen hier alle Helden des Spiels bereit.
+
+![Der Comp Builder mit einem Beispielteam](images/comp-builder-de.png)
+
 ## Ein Team planen
 
 1. Öffne den Reiter **Comp Builder**.
 2. Klicke auf **+**, um ein Team anzulegen. Bis zu 30 Teams sind möglich.
 3. Trage einen **Teamnamen** ein und, wenn du willst, einen Kommentar, zum Beispiel wen man zuerst angreifen soll.
 4. Wähle unter **Arena-Vorlagen** ein Spielfeld: Arena I bis V, die Arena-Vorlagen oder die Felder der Supreme Arena.
-5. Suche unter **Helden** einen Helden und setze ihn auf ein Feld. Höchstens fünf Helden pro Seite, und jeder Held nur einmal pro Team.
+5. Suche rechts unter **Helden** einen Helden oder filtere nach Fraktion und ziehe ihn auf ein Feld. Höchstens fünf Helden pro Seite, und jeder Held nur einmal pro Team. Beschwörungen und Phantimals stehen unter **Andere**.
 6. Klicke unter **Artefakte** auf einen Artefakt-Platz und dann auf ein Artefakt.
 7. Wähle einen **Boss** für das Team. Sein Bild erscheint auf dem Teilen-Bild.
+8. **Team speichern** neben dem Boss legt das Team in deiner Sammlung ab (siehe unten).
 
 Deine Teams werden automatisch gespeichert.
 
@@ -27,8 +32,12 @@ Deine Teams werden automatisch gespeichert.
 | **ALLE Duplikate prüfen** | Warnt, wenn ein Held in mehr als einem Team steckt. |
 | **Einheiten entfernen** | Nimmt alle Helden vom Spielfeld. |
 | **Alles leeren** | Setzt das Team auf Arena I zurück. Name und Kommentar bleiben. |
+| **ALLE Einheiten entfernen** | Nimmt die Helden von den Spielfeldern aller Teams. |
 
 - **Rechtsklick auf einen Helden** zeigt alle Fertigkeiten mit jeder Stufe, Abklingzeiten und Freischaltungen.
+
+  ![Fertigkeitenfenster nach einem Rechtsklick](images/comp-skills-de.png)
+
 - **Doppelklick auf einen Helden** nimmt ihn vom Spielfeld.
 - Die Ansicht **Aufstiege** listet die Helden deiner Teams mit Aufstieg und EX-Stufe. **Formationen** bringt dich zurück zum Spielfeld.
 

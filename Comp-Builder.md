@@ -4,15 +4,20 @@
 
 The **Comp Builder** tab lets you plan arena and Dream Realm teams inside ADBHelper. Place heroes and artifacts on the board, give each team a name, a comment and a boss, and share it as a picture. It does not need the game or the emulator.
 
+The hero list comes from the [hero database](Hero-Box-and-Hero-Database#hero-database). Scan it once in **Settings**, then all heroes of the game are available here.
+
+![The Comp Builder with an example team](images/comp-builder-en.png)
+
 ## Plan a team
 
 1. Open the **Comp Builder** tab.
 2. Click **+** to add a team. You can have up to 30 teams.
 3. Enter a **Team name** and, if you like, a comment, for example who to focus first.
 4. Pick a board under **Arena Presets**: Arena I to V, the Arena Templates or the Supreme Arena boards.
-5. Under **Units**, search a hero and place it on a tile. At most five heroes per side, and each hero only once per team.
+5. Under **Units** on the right, search a hero or filter by faction, and drag it onto a tile. At most five heroes per side, and each hero only once per team. Summons and Phantimals are under **Other**.
 6. Under **Artifacts**, click an artifact slot and then an artifact.
 7. Pick a **Boss** for the team. Its picture appears on the share picture.
+8. **Save team** next to the boss keeps the team in your library (see below).
 
 Your teams are saved automatically.
 
@@ -27,8 +32,12 @@ Your teams are saved automatically.
 | **Check ALL Duplicates** | Warns when a hero is used in more than one team. |
 | **Clear Units** | Takes all heroes off the board. |
 | **Clear All** | Resets the team to Arena I. Name and comment stay. |
+| **Clear ALL Units** | Takes the heroes off the boards of all teams. |
 
 - **Right-click a hero** to see all of its skills with every level, cooldowns and unlocks.
+
+  ![Skill window after a right-click](images/comp-skills-en.png)
+
 - **Double-click a hero** to take it off the board.
 - The **Ascensions** view lists the heroes of your teams with their ascension and EX level. **Formations** goes back to the board.
 
