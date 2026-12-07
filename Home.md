@@ -6,9 +6,9 @@
 
 **[Deutsch → Startseite](Startseite)**
 
-ADBHelper plays the everyday parts of **AFK Journey** for you. It runs on your Windows PC and controls the game on an Android emulator or phone through ADB. It works best with [MuMu Player](https://www.mumuplayer.com/installation/). You pick what it should do, press **Start**, and watch the counters go up. Besides that, it shows your heroes in the **Hero Box** and helps you plan teams in the **Comp Builder**.
+ADBHelper plays the everyday parts of **AFK Journey** for you. It runs on your Windows PC and controls the game on an Android emulator or phone through ADB. It works best with [MuMu Player](https://www.mumuplayer.com/installation/). You pick what it should do, press **Start**, and watch the counters go up. Besides that, it shows your heroes in the **Hero Box** and helps you plan teams in the **Comp Builder**. With **Remote control** you can start and stop it from your phone.
 
-This guide describes **version 0.7.1**.
+This guide describes **version 0.8.0**.
 
 ![ADBHelper dashboard](images/dashboard-en.png)
 
@@ -23,10 +23,11 @@ This guide describes **version 0.7.1**.
 
 - [Hero Box and hero database](Hero-Box-and-Hero-Database): all your heroes with ascension and EX weapon, as a picture for Discord.
 - [Comp Builder](Comp-Builder): plan arena and Dream Realm teams and share them as a picture.
+- [Remote control](Remote-Control): start, stop and watch ADBHelper from your phone.
 - [Scanners](Scanners): export your heroes for AFKJ Tracker and your guild data for AFKJ Guild Manager.
 - [Fishing](Fishing): the fishing preview.
 - [Progress and recovery](Progress-and-Recovery): counters, charts, and what happens when something goes wrong.
-- [Settings](Settings): device, ADB path, language, log files, hero database, updates.
+- [Settings](Settings): device, ADB path, language, log files, hero database, remote control, updates.
 - [Troubleshooting](Troubleshooting): common problems and how to report a bug.
 
 ## What ADBHelper will not do
@@ -34,4 +35,4 @@ This guide describes **version 0.7.1**.
 - It never spends Gold on teams or battles. Extra Dream Realm attempts with Gold only happen if you switch that on.
 - It never buys Arena attempts. It only takes extra attempts when the game shows a price of zero diamonds.
 - Diamond purchases only happen in the Daily routine, only if you switch them on, and only up to your budget.
-- If a dialog or price is unclear, ADBHelper stops instead of buying.
+- If a dialog or price is unclear, ADBHelper buys nothing.

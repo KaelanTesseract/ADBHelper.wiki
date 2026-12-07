@@ -39,6 +39,8 @@ Your settings and your Daily routine stay as they are.
 - A green icon next to **Settings** shows that an update is ready. Click it to read the patch notes.
 - Click **Download and install**. If an action is running, the update waits until it is done.
 - ADBHelper checks the download and restarts by itself.
+- ADBHelper reads new versions straight from the GitHub release page. No GitHub login is needed. If GitHub limits requests for a while, ADBHelper says so; just try again later.
+- If the patch notes cannot be loaded, the update is still shown, with a link to the release page.
 - Each update also brings the matching signed picture package with hero portraits, symbols and Comp Builder pictures. ADBHelper does not load pictures from other websites.
 
 To check by hand: **Settings → App updates → Check for updates**.

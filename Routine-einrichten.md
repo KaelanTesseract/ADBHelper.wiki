@@ -80,8 +80,14 @@ Heutige Käufe zählen zu beiden Grenzen. Setze **Kostenlose Sanduhren** davor, 
 
 Jedes Budget ist der Höchstbetrag dieser Währung pro Lauf. Ein Budget von **0** überspringt den Kauf.
 
-Kann ADBHelper einen Preis nicht sicher erkennen, hält es an und kauft nichts.
+Kann ADBHelper einen Preis nicht sicher erkennen, kauft es nichts. Manchmal fragt das Spiel **Confirm to use Diamonds?** oder **Use 💎x50 to get 120 minutes worth of AFK Rewards?**. ADBHelper bestätigt nur, wenn der angezeigte Betrag dem geplanten Preis entspricht. Bei jedem anderen Betrag bricht es ab und überspringt das Angebot.
 
 ## Während des Laufs
 
 Die Kachel Daily zeigt zum Beispiel **Schritt 2/7 · Arena**. **Stop** beendet die ganze Routine, nicht nur den aktuellen Schritt.
+
+Schlägt ein Schritt fehl, läuft die Daily weiter. ADBHelper schreibt den Fehler ins Log, geht zurück zum Hauptbildschirm des Spiels und macht mit dem nächsten Schritt weiter. Am Ende zählt es die fehlgeschlagenen Schritte auf. Ein Schritt nach einem unklaren Schritt (zum Beispiel **Collect Affinity** nach einem unklaren Zug in der **Noble Tavern**) läuft trotzdem; nur der unklare Schritt selbst gilt als fehlgeschlagen.
+
+Ganz anhalten tut die Daily weiterhin, wenn du **Stop** drückst, wenn das Gerät nach den Wiederverbindungsversuchen nicht erreichbar bleibt oder wenn sich das Spiel nicht neu starten lässt.
+
+Du kannst die Daily auch vom Handy aus starten und stoppen. Siehe [Fernsteuerung](Fernsteuerung).

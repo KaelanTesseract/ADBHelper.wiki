@@ -54,6 +54,10 @@ ADBHelper schreibt pro Tag eine Log-Datei und behält die letzten sieben Tage. *
 
 **Heldendatenbank scannen** liest die Werte aller eigenen Helden in `heroes.json`. Siehe [Hero Box und Heldendatenbank](Hero-Box-und-Heldendatenbank#heldendatenbank).
 
+## Fernsteuerung
+
+**ADBHelper vom Handy aus steuern** schaltet die Fernsteuerung ein. Von Haus aus ist sie aus. Hier zeigst du den QR-Code an, kopierst den Link oder erzeugst einen neuen Code und siehst, wann dein Handy zuletzt da war. Siehe [Fernsteuerung](Fernsteuerung).
+
 ## App-Updates
 
 - **Auf Updates prüfen** sucht sofort nach einer neuen Version.

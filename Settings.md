@@ -54,6 +54,10 @@ ADBHelper writes one log file per day and keeps the last seven days. **Open log 
 
 **Scan hero database** reads the stats of every hero you own into `heroes.json`. See [Hero Box and hero database](Hero-Box-and-Hero-Database#hero-database).
 
+## Remote control
+
+**Control ADBHelper from your phone** switches remote control on. It is off by default. Here you show the QR code, copy the link or generate a new code, and see when your phone was last seen. See [Remote control](Remote-Control).
+
 ## App updates
 
 - **Check for updates** looks for a new version now.

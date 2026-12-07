@@ -4,7 +4,7 @@
 
 ## Activity
 
-The **Activity** area shows the **CURRENT GAME MODE** and its counters, for example **ATTEMPTS**, **WINS**, **CLEARED**, **COLLECTED** or **PURCHASES**. After the run it shows the **LAST GAME MODE**.
+The **Activity** area shows the **CURRENT GAME MODE** and its counters, for example **ATTEMPTS**, **WINS**, **CLEARED**, **COLLECTED** or **PURCHASES**. Dura's Trials also counts **SWEEPS**. After the run it shows the **LAST GAME MODE**.
 
 ## Statistics
 
@@ -37,4 +37,4 @@ ADBHelper tries to fix common problems by itself:
 
 While it recovers, the card shows **RECOVERING**.
 
-If it cannot recover, the action stops with a message. See [Troubleshooting](Troubleshooting).
+If it cannot recover, the action stops with a message. In the Daily routine, only that step fails and the Daily continues with the next one (see [Daily routine](Daily-Routine#during-the-run)). See [Troubleshooting](Troubleshooting).

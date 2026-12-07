@@ -16,7 +16,7 @@ The hero list comes from the [hero database](Hero-Box-and-Hero-Database#hero-dat
 4. Pick a board under **Arena Presets**: Arena I to V, the Arena Templates or the Supreme Arena boards.
 5. Under **Units** on the right, search a hero or filter by faction, and drag it onto a tile. At most five heroes per side, and each hero only once per team. Summons and Phantimals are under **Other**.
 6. Under **Artifacts**, click an artifact slot and then an artifact.
-7. Pick a **Boss** for the team. Its picture appears on the share picture.
+7. Pick a **Boss** for the team. Its picture appears on the share picture. Right-click the boss to see its skills.
 8. **Save team** next to the boss keeps the team in your library (see below).
 
 Your teams are saved automatically.
@@ -53,4 +53,4 @@ Your teams are saved automatically.
 
 ## Pictures
 
-All hero, artifact and boss pictures come with ADBHelper. Phantimals and a few summons show their names until pictures are available. Skills come from gacha.gg, boss art from gacha.gg and Yaphalla.
+All hero, artifact and boss pictures come with ADBHelper. Phantimals and a few summons show their names until pictures are available. Skills come from gacha.gg, boss skills from gacha.gg and Yaphalla, boss art from gacha.gg and Yaphalla.

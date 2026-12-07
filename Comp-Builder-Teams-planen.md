@@ -16,7 +16,7 @@ Die Heldenliste kommt aus der [Heldendatenbank](Hero-Box-und-Heldendatenbank#hel
 4. Wähle unter **Arena-Vorlagen** ein Spielfeld: Arena I bis V, die Arena-Vorlagen oder die Felder der Supreme Arena.
 5. Suche rechts unter **Helden** einen Helden oder filtere nach Fraktion und ziehe ihn auf ein Feld. Höchstens fünf Helden pro Seite, und jeder Held nur einmal pro Team. Beschwörungen und Phantimals stehen unter **Andere**.
 6. Klicke unter **Artefakte** auf einen Artefakt-Platz und dann auf ein Artefakt.
-7. Wähle einen **Boss** für das Team. Sein Bild erscheint auf dem Teilen-Bild.
+7. Wähle einen **Boss** für das Team. Sein Bild erscheint auf dem Teilen-Bild. Ein Rechtsklick auf den Boss zeigt seine Fertigkeiten.
 8. **Team speichern** neben dem Boss legt das Team in deiner Sammlung ab (siehe unten).
 
 Deine Teams werden automatisch gespeichert.
@@ -53,4 +53,4 @@ Deine Teams werden automatisch gespeichert.
 
 ## Bilder
 
-Alle Bilder von Helden, Artefakten und Bossen kommen mit ADBHelper. Phantimals und einige Beschwörungen zeigen ihren Namen, bis es Bilder gibt. Die Fertigkeiten stammen von gacha.gg, die Bossbilder von gacha.gg und Yaphalla.
+Alle Bilder von Helden, Artefakten und Bossen kommen mit ADBHelper. Phantimals und einige Beschwörungen zeigen ihren Namen, bis es Bilder gibt. Die Fertigkeiten stammen von gacha.gg, die Boss-Fertigkeiten von gacha.gg und Yaphalla, die Bossbilder von gacha.gg und Yaphalla.

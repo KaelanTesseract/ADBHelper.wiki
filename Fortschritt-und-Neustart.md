@@ -4,7 +4,7 @@
 
 ## Aktivität
 
-Der Bereich **Aktivität** zeigt den **AKTUELLEN SPIELMODUS** und seine Zähler, zum Beispiel **VERSUCHE**, **SIEGE**, **GECLEART**, **ABGEHOLT** oder **KÄUFE**. Nach dem Lauf steht dort der **LETZTE SPIELMODUS**.
+Der Bereich **Aktivität** zeigt den **AKTUELLEN SPIELMODUS** und seine Zähler, zum Beispiel **VERSUCHE**, **SIEGE**, **GECLEART**, **ABGEHOLT** oder **KÄUFE**. Bei Dura's Trials zählt es außerdem **SWEEPS**. Nach dem Lauf steht dort der **LETZTE SPIELMODUS**.
 
 ## Statistiken
 
@@ -37,4 +37,4 @@ ADBHelper versucht, typische Probleme selbst zu lösen:
 
 Während der Wiederherstellung zeigt die Kachel **NEUSTART**.
 
-Klappt es nicht, hält die Aktion mit einer Meldung an. Siehe [Hilfe bei Problemen](Hilfe-bei-Problemen).
+Klappt es nicht, hält die Aktion mit einer Meldung an. In der Daily-Routine schlägt nur dieser Schritt fehl, und die Daily macht mit dem nächsten weiter (siehe [Routine einrichten](Routine-einrichten#während-des-laufs)). Siehe [Hilfe bei Problemen](Hilfe-bei-Problemen).

@@ -11,7 +11,7 @@ Diese vier Aktionen nutzen die Teameinstellungen weiter unten.
 | Aktion | Was sie macht |
 | --- | --- |
 | **AFK Stages** | Pusht normale Stages, Season-Stages oder beides. Bei beiden kommt zuerst Season, dann Normal. |
-| **Season Legend Trial** | Pusht die gewählten Fraktionstürme in der Reihenfolge Lightbearer, Wilder, Graveborn, Mauler. Heute geschlossene Türme werden übersprungen. |
+| **Season Legend Trial** | Pusht die gewählten Fraktionstürme in der Reihenfolge Lightbearer, Wilder, Graveborn, Mauler. Heute geschlossene Türme werden übersprungen. Schafft kein Team die nächste Etage, endet dieser Turm und der nächste gewählte beginnt. |
 | **Union Campaign** | Pusht die Etagen der Gildenkampagne. Du musst in einer Gilde sein und die Kampagne muss freigeschaltet sein. |
 | **Dura's Trials** | Kämpft einmal, wenn die gewählte Stufe **Battle** zeigt. Schaltest du **Tägliche Sweeps ausführen, wenn Sweep verfügbar ist** ein, nutzt es die täglichen Sweeps (bis zu sechs auf einmal), nachdem es Menge und Token-Kosten geprüft hat. |
 

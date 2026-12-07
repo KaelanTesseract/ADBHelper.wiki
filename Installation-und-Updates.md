@@ -39,6 +39,8 @@ Deine Einstellungen und deine Daily-Routine bleiben erhalten.
 - Ein grünes Symbol neben **Einstellungen** zeigt ein Update an. Ein Klick darauf öffnet die Patchnotes.
 - Klicke auf **Herunterladen und installieren**. Läuft gerade eine Aktion, wartet das Update, bis sie fertig ist.
 - ADBHelper prüft den Download und startet von selbst neu.
+- ADBHelper liest neue Versionen direkt von der Release-Seite bei GitHub. Ein GitHub-Konto brauchst du nicht. Begrenzt GitHub gerade die Anfragen, sagt ADBHelper das; versuche es dann einfach später noch einmal.
+- Lassen sich die Patchnotes nicht laden, erscheint das Update trotzdem, mit einem Link zur Release-Seite.
 - Jedes Update bringt außerdem das passende signierte Bilderpaket mit Heldenporträts, Symbolen und den Bildern für den Comp Builder. ADBHelper lädt keine Bilder von anderen Webseiten.
 
 Von Hand prüfen: **Einstellungen → App-Updates → Auf Updates prüfen**.

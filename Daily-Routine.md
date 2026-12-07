@@ -80,8 +80,14 @@ Purchases made earlier today count toward both limits. Put **Free hourglasses** 
 
 Each budget is the most that currency may cost per run. A budget of **0** skips that purchase.
 
-If ADBHelper cannot confirm a price, it stops and buys nothing.
+If ADBHelper cannot confirm a price, it buys nothing. Sometimes the game asks **Confirm to use Diamonds?** or **Use 💎x50 to get 120 minutes worth of AFK Rewards?**. ADBHelper confirms only when the amount shown is the price it planned to pay. Any other amount is cancelled and the offer is skipped.
 
 ## During the run
 
 The Daily card shows **Step 2/7 · Arena** and so on. **Stop** ends the whole routine, not only the current step.
+
+If a step fails, the Daily does not stop. ADBHelper writes the error to the log, goes back to the game's main screen and continues with the next step. At the end it lists the steps that failed. A step that depends on an unclear step before it (for example **Collect Affinity** after an unclear **Noble Tavern** pull) still runs; only the unclear step itself is marked as failed.
+
+The Daily still stops completely when you press **Stop**, when the device cannot be reached again after the reconnect attempts, or when the game cannot be restarted.
+
+You can also start and stop the Daily from your phone. See [Remote control](Remote-Control).

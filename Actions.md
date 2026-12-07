@@ -11,7 +11,7 @@ These four actions use the team settings below.
 | Action | What it does |
 | --- | --- |
 | **AFK Stages** | Pushes normal stages, Season stages, or both. When both are selected, Season stages run first. |
-| **Season Legend Trial** | Pushes the faction towers you selected, in the order Lightbearer, Wilder, Graveborn, Mauler. Towers that are closed today are skipped. |
+| **Season Legend Trial** | Pushes the faction towers you selected, in the order Lightbearer, Wilder, Graveborn, Mauler. Towers that are closed today are skipped. When no team clears the next floor, that tower ends and the next selected tower starts. |
 | **Union Campaign** | Pushes the guild campaign floors. You need to be in a guild and the campaign must be unlocked. |
 | **Dura's Trials** | Fights once when the selected stage shows **Battle**. If you switch on **Run daily sweeps when Sweep is available**, it uses the daily sweeps (up to six at a time) after checking the amount and the token cost. |
 

@@ -45,6 +45,10 @@ ADBHelper kauft nur im Rahmen deines Budgets und erst, wenn der Preis sicher erk
 
 Der Download war beschädigt oder stammt nicht vom offiziellen Release. Es wurde nichts installiert. Lade ADBHelper neu von der [Release-Seite](https://github.com/KaelanTesseract/ADBHelper/releases/latest).
 
+## „Update check failed: http status: 403“
+
+Versionen vor 0.7.4 fragten die GitHub-Schnittstelle, die nur wenige Anfragen pro Stunde erlaubt. Lade **ADBHelper-Setup-x64.exe** von der [Release-Seite](https://github.com/KaelanTesseract/ADBHelper/releases/latest) und installiere es über deine Version. Deine Einstellungen bleiben. Ab 0.7.4 kommt diese Meldung nicht mehr.
+
 ## Das Update kann die Datei nicht ersetzen
 
 Eine ältere einzelne EXE braucht einen Ordner, in dem du schreiben darfst. Verschiebe sie aus `C:\Programme` heraus oder nutze den Installer.
@@ -52,6 +56,18 @@ Eine ältere einzelne EXE braucht einen Ordner, in dem du schreiben darfst. Vers
 ## „Die automatische Wiederherstellung ist nach drei Spielneustarts fehlgeschlagen“
 
 Das Spiel ließ sich dreimal hintereinander nicht zurückholen. Prüfe den Emulator, starte ihn notfalls neu und starte die Aktion noch einmal.
+
+## Die Daily nennt am Ende fehlgeschlagene Schritte
+
+Ein fehlgeschlagener Schritt hält die Daily nicht mehr an; ADBHelper macht mit dem nächsten Schritt weiter und zählt die fehlgeschlagenen am Ende auf. In der Log-Datei des Tages (**Einstellungen → Log-Dateien → Log-Ordner öffnen**) steht, warum ein Schritt nicht geklappt hat. Schau im Spiel nach einem Fenster oder einem ungewohnten Bildschirm und starte die Daily noch einmal. Scheitert derselbe Schritt immer wieder, melde ihn (siehe unten).
+
+## „Can't find service: package“
+
+Die Daily wurde gestartet, während der Emulator noch hochfuhr. Seit 0.7.2 wartet ADBHelper, bis Android bereit ist. Siehst du die Meldung, aktualisiere ADBHelper.
+
+## Die Fernsteuerung verbindet sich nicht
+
+Siehe [Fernsteuerung](Fernsteuerung#wenn-etwas-nicht-geht).
 
 ## Heldenporträts oder Bilder im Comp Builder fehlen
 

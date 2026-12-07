@@ -45,6 +45,10 @@ ADBHelper only buys within your budget and only after confirming the price. Rais
 
 The download was damaged or does not come from the official release. Nothing was installed. Download ADBHelper again from the [release page](https://github.com/KaelanTesseract/ADBHelper/releases/latest).
 
+## "Update check failed: http status: 403"
+
+Versions before 0.7.4 asked the GitHub API, which only allows a few requests per hour. Download **ADBHelper-Setup-x64.exe** from the [release page](https://github.com/KaelanTesseract/ADBHelper/releases/latest) and install it over your current version. Your settings stay. From 0.7.4 on, this message no longer appears.
+
 ## The update cannot replace the file
 
 An older standalone EXE needs a folder you can write to. Move it out of `C:\Program Files`, or use the installer.
@@ -52,6 +56,18 @@ An older standalone EXE needs a folder you can write to. Move it out of `C:\Prog
 ## "Automatic recovery failed after three game restarts"
 
 The game could not be brought back three times in a row. Check the emulator, restart it if needed, and start the action again.
+
+## The Daily lists failed steps at the end
+
+A failed step does not stop the Daily any more; ADBHelper continues with the next step and lists the failed ones at the end. Open today's log file (**Settings → Log files → Open log folder**) to see why a step failed. Check the game for a pop-up or an unusual screen and start the Daily again. If the same step keeps failing, report it (see below).
+
+## "Can't find service: package"
+
+The Daily was started while the emulator was still booting. Since 0.7.2, ADBHelper waits until Android is ready. If you see this message, update ADBHelper.
+
+## Remote control does not connect
+
+See [Remote control](Remote-Control#when-something-does-not-work).
 
 ## Hero portraits or Comp Builder pictures are missing
 
