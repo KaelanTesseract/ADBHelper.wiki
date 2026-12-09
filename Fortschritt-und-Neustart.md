@@ -4,7 +4,7 @@
 
 ## Aktivität
 
-Der Bereich **Aktivität** zeigt den **AKTUELLEN SPIELMODUS** und seine Zähler, zum Beispiel **VERSUCHE**, **SIEGE**, **GECLEART**, **ABGEHOLT** oder **KÄUFE**. Bei Dura's Trials zählt es außerdem **SWEEPS**. Nach dem Lauf steht dort der **LETZTE SPIELMODUS**.
+Der Bereich **Aktivität** zeigt den **AKTUELLEN SPIELMODUS** und seine Zähler, zum Beispiel **VERSUCHE**, **SIEGE**, **GECLEART**, **ABGEHOLT** oder **KÄUFE**. Bei Dura's Trials zählt es außerdem **SWEEPS**, bei Ausrüstung schmieden **TEILE GESCHMIEDET**. Nach dem Lauf steht dort der **LETZTE SPIELMODUS**.
 
 ## Statistiken
 

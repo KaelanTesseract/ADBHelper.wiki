@@ -91,3 +91,18 @@ If a step fails, the Daily does not stop. ADBHelper writes the error to the log,
 The Daily still stops completely when you press **Stop**, when the device cannot be reached again after the reconnect attempts, or when the game cannot be restarted.
 
 You can also start and stop the Daily from your phone. See [Remote control](Remote-Control).
+
+## Custom routines
+
+Besides Daily you can build your own routines, for example a short one for the evening. They live in the **My routines** card on the dashboard.
+
+1. Click **New routine**. The routine is called **Routine 1** at first.
+2. In the **Custom routine** window, enter a **Name** and add steps from **Rewards**, **Heroes** and **Shop**, just like in the Daily routine. Each step can be added only once.
+3. Close the window. The routine is saved automatically.
+4. Click **Start** next to the routine.
+
+- Battles cannot be part of a custom routine; they stay in the Daily.
+- **Diamond hourglasses** and **Emporium purchases** have their own budgets in each routine.
+- You can keep up to 10 routines. The **gear** next to a routine opens it again; **Delete routine** removes it after a question.
+- While a custom routine runs, the card shows its name and the step, for example **Evening · step 2/4**.
+- With [remote control](Remote-Control) on, you can start, change and create custom routines from your phone.

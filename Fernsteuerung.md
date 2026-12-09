@@ -10,7 +10,7 @@ Die Fernsteuerung ist **von Haus aus aus**. Solange sie aus ist, baut ADBHelper 
 
 1. Öffne in ADBHelper **Einstellungen → Fernsteuerung**.
 2. Setze den Haken bei **ADBHelper vom Handy aus steuern**. ADBHelper erzeugt einen Code für diesen PC. In der Statuszeile steht dann **Noch kein Handy verbunden.**
-3. Klicke auf **QR-Code anzeigen** und scanne ihn mit der Kamera deines Handys. Oder klicke auf **Link kopieren** und öffne den Link auf dem Handy.
+3. Klicke auf **QR-Code anzeigen** und scanne ihn mit der Kamera deines Handys. Oder klicke auf **Link kopieren** (ADBHelper bestätigt mit **Link kopiert.**) und öffne den Link auf dem Handy.
 4. Setze auf dem Handy ein Lesezeichen oder lege die Seite auf den Startbildschirm, damit du sie später wieder öffnen kannst.
 
 Du brauchst kein Konto und kein Passwort. Jede Installation erzeugt ihren eigenen Code. Schaltest du die Fernsteuerung aus und wieder ein, bleibt der Code gleich und dein Handy funktioniert weiter.
@@ -26,9 +26,17 @@ Die Seite auf dem Handy zeigt:
 - denselben Bereich **Aktivität** wie am PC,
 - das **Letzte Daily-Ergebnis**, jeder Schritt mit **OK** oder **Fehler**.
 
-Vom Handy aus startest du **Daily**, **AFK Stages**, **Season Legend Trial**, **Union Campaign**, **Dura's Trials**, **Arena**, **Supreme Arena** und **Dream Realm**, und mit **Stopp** hältst du die laufende Aktion an. Jede Aktion nimmt die Einstellungen, die du am PC gemacht hast.
+Vom Handy aus startest du **Daily**, **AFK Stages**, **Season Legend Trial**, **Union Campaign**, **Dura's Trials**, **Arena**, **Supreme Arena** und **Dream Realm**, und mit **Stopp** hältst du die laufende Aktion an. Unter **Meine Routinen** startest du deine [eigenen Routinen](Routine-einrichten#eigene-routinen).
 
-**Nur am PC:** Helden-Scan, Guild-Manager-Scan, Angeln, Einstellungen, der Daily-Editor, die Geräteverbindung und Updates.
+### Einstellungen auf dem Handy
+
+Die Ansicht **Einstellungen** auf dem Handy zeigt die Einstellungen der Aktionen oben, die Daily-Routine und deine eigenen Routinen. Dort kannst du sie ändern, mit **Neu** eine Routine anlegen oder eine löschen.
+
+- Der PC übernimmt eine Änderung nur, wenn gerade nichts läuft. Während eines Laufs zeigt das Handy **Beende den aktuellen Lauf, um die Einstellungen zu bearbeiten.**
+- Der PC prüft jeden Wert gegen dieselben Grenzen wie seine eigenen Einstellungen.
+- Das Log am PC hält fest, welche Einstellungen von welchem Handy geändert wurden.
+
+**Nur am PC:** Helden-Scan, Guild-Manager-Scan, Angeln, Ausrüstung schmieden, die allgemeinen Einstellungen (Sprache, Gerät, Fernsteuerung), die Geräteverbindung und Updates.
 
 Die Knöpfe auf dem Handy werden frei, sobald ADBHelper antwortet. Nach einem Tipp steht dort **Gesendet, warte auf Bestätigung…** und dann **Bestätigt.** Läuft schon eine andere Aktion, zeigt das Handy **Es läuft bereits eine andere Aktion.**
 
@@ -57,4 +65,5 @@ Der Link und der QR-Code enthalten den Schlüssel zu deinem PC. Wer sie hat, kan
 | *Dieser Link ist beschädigt.* (auf dem Handy) | Kopiere den Link in ADBHelper erneut oder scanne den QR-Code noch einmal. |
 | *Bitte aktualisiere ADBHelper.* (auf dem Handy) | Die Seite ist neuer als dein ADBHelper. Installiere das neueste Update. |
 | *Bitte lade die Seite neu.* (auf dem Handy) | Dein ADBHelper ist neuer als die Seite. Lade die Seite neu. |
+| Leere Knöpfe auf dem Handy nach einem Update | Lade die Seite neu. Seit 0.8.3 lädt die Seite ihre neuen Dateien von selbst. |
 | *Die Fernsteuerung wurde unerwartet beendet.* | Setze den Haken unter **Einstellungen → Fernsteuerung** wieder. |

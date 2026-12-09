@@ -2,7 +2,7 @@
 
 **[Deutsch → Scanner](Scanner)**
 
-The two scanners read data from the game and save it as JSON files on your PC. Both need the game language set to **English**.
+The two scanners read data from the game and save it as JSON files on your PC. Both need the game language set to **English**. Both are marked **Beta** on the dashboard because they are not yet fully tested. Check the files before you import them.
 
 The files go into a new folder for each run under `%APPDATA%\ADBHelper\scans`. After the scan, click **Copy export path** on the card and paste the path into File Explorer.
 

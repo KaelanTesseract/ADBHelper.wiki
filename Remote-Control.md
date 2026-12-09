@@ -10,7 +10,7 @@ Remote control is **off by default**. While it is off, ADBHelper makes no connec
 
 1. In ADBHelper, open **Settings → Remote control**.
 2. Tick **Control ADBHelper from your phone**. ADBHelper creates a code for this PC. The status line then shows **No phone yet.**
-3. Click **Show QR code** and scan it with your phone's camera. Or click **Copy link** and open the link on your phone.
+3. Click **Show QR code** and scan it with your phone's camera. Or click **Copy link** (ADBHelper confirms with **Link copied.**) and open the link on your phone.
 4. Bookmark the page on your phone or add it to your home screen, so you can open it again later.
 
 No account and no password are needed. Every installation creates its own code. When you switch remote control off and on again, the code stays the same and your phone keeps working.
@@ -26,9 +26,17 @@ The phone page shows:
 - the same **Activity** panel as on the PC,
 - the **Last Daily result** with every step marked **OK** or **Failed**.
 
-The phone can start **Daily**, **AFK Stages**, **Season Legend Trial**, **Union Campaign**, **Dura's Trials**, **Arena**, **Supreme Arena** and **Dream Realm**, and it can **Stop** the running action. Each action uses the settings you made on the PC.
+The phone can start **Daily**, **AFK Stages**, **Season Legend Trial**, **Union Campaign**, **Dura's Trials**, **Arena**, **Supreme Arena** and **Dream Realm**, and it can **Stop** the running action. Under **My routines** it starts your [custom routines](Daily-Routine#custom-routines).
 
-**Only on the PC:** Hero Scan, Guild Manager Scan, Fishing, settings, the Daily routine editor, the device connection and updates.
+### Settings on the phone
+
+The **Settings** view on the phone shows the settings of the actions above, the Daily routine and your custom routines. You can change them there, create a new routine with **New**, or delete one.
+
+- The PC applies a change only while nothing runs. During a run the phone shows **Stop the current run to edit the settings.**
+- The PC checks every value against the same limits as its own settings.
+- The log on the PC notes which settings were changed from which phone.
+
+**Only on the PC:** Hero Scan, Guild Manager Scan, Fishing, Forge Equipment, general settings (language, device, remote control), the device connection and updates.
 
 The buttons on the phone unlock as soon as ADBHelper answers. After a tap the page shows **Sent, waiting for confirmation…** and then **Confirmed.** If another action is already running, the phone shows **Another action is running.**
 
@@ -57,4 +65,5 @@ The link and the QR code contain the key to your PC. Anyone who has them can sta
 | *This link is broken.* (on the phone) | Copy the link again in ADBHelper, or scan the QR code again. |
 | *Please update ADBHelper.* (on the phone) | The page is newer than your ADBHelper. Install the latest update. |
 | *Please reload the page.* (on the phone) | Your ADBHelper is newer than the page. Reload the page. |
+| Empty buttons on the phone after an update | Reload the page. Since 0.8.3 the page loads its new files by itself. |
 | *Remote control stopped unexpectedly.* | Tick the switch again in **Settings → Remote control**. |

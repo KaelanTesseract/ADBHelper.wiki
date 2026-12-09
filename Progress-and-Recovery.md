@@ -4,7 +4,7 @@
 
 ## Activity
 
-The **Activity** area shows the **CURRENT GAME MODE** and its counters, for example **ATTEMPTS**, **WINS**, **CLEARED**, **COLLECTED** or **PURCHASES**. Dura's Trials also counts **SWEEPS**. After the run it shows the **LAST GAME MODE**.
+The **Activity** area shows the **CURRENT GAME MODE** and its counters, for example **ATTEMPTS**, **WINS**, **CLEARED**, **COLLECTED** or **PURCHASES**. Dura's Trials also counts **SWEEPS**, Forge Equipment counts **ITEMS FORGED**. After the run it shows the **LAST GAME MODE**.
 
 ## Statistics
 

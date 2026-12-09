@@ -10,7 +10,7 @@ Diese vier Aktionen nutzen die Teameinstellungen weiter unten.
 
 | Aktion | Was sie macht |
 | --- | --- |
-| **AFK Stages** | Pusht normale Stages, Season-Stages oder beides. Bei beiden kommt zuerst Season, dann Normal. |
+| **AFK Stages** | Pusht normale Stages, Season-Stages oder beides. Bei beiden kommt zuerst Season, dann Normal. Hast du die normalen Stages durch, startet es die Season-Stages über den Knopf **Phantimal Challenge** und meldet die normalen als abgeschlossen. Lässt sich das nächste vorgeschlagene Team nicht öffnen, öffnet es die Stage neu und macht mit dem nächsten Team weiter (höchstens zweimal pro Stage). |
 | **Season Legend Trial** | Pusht die gewählten Fraktionstürme in der Reihenfolge Lightbearer, Wilder, Graveborn, Mauler. Heute geschlossene Türme werden übersprungen. Schafft kein Team die nächste Etage, endet dieser Turm und der nächste gewählte beginnt. |
 | **Union Campaign** | Pusht die Etagen der Gildenkampagne. Du musst in einer Gilde sein und die Kampagne muss freigeschaltet sein. |
 | **Dura's Trials** | Kämpft einmal, wenn die gewählte Stufe **Battle** zeigt. Schaltest du **Tägliche Sweeps ausführen, wenn Sweep verfügbar ist** ein, nutzt es die täglichen Sweeps (bis zu sechs auf einmal), nachdem es Menge und Token-Kosten geprüft hat. |
@@ -44,7 +44,9 @@ Diese Aktionen nutzen immer das Team, das du im Spiel eingestellt hast.
 | Aktion | Seite |
 | --- | --- |
 | **Daily** | Führt deine gespeicherte Routine aus. Siehe [Routine einrichten](Routine-einrichten). |
-| **AFKJ Tracker Scan**, **Guild Manager Scan** | Siehe [Scanner](Scanner). |
+| **Ausrüstung schmieden** | Geht im Resonanz-Saal in der Ausrüstungsansicht alle sechs Klassen durch. Es recycelt alte Ausrüstung, wenn **Recycle** angezeigt wird, schmiedet jedes Teil mit **Forge** bis zur höchsten Schmiedestufe und legt es an. Reichen Gold oder Kristalle nicht, geht es mit der nächsten Klasse weiter. Der Zähler heißt **TEILE GESCHMIEDET**. |
+| **Meine Routinen** | Deine eigenen Routinen neben der Daily. Siehe [Routine einrichten](Routine-einrichten#eigene-routinen). |
+| **AFKJ Tracker Scan**, **Guild Manager Scan** | Als **Beta** markiert. Siehe [Scanner](Scanner). |
 | **Angeln** | Vorschau. Siehe [Angeln](Angeln). |
 
 ## Schritte, die es nur in der Daily-Routine gibt

@@ -2,7 +2,7 @@
 
 **[English → Scanners](Scanners)**
 
-Die beiden Scanner lesen Daten aus dem Spiel und speichern sie als JSON-Dateien auf deinem PC. Beide brauchen die Spielsprache **Englisch**.
+Die beiden Scanner lesen Daten aus dem Spiel und speichern sie als JSON-Dateien auf deinem PC. Beide brauchen die Spielsprache **Englisch**. Auf dem Dashboard sind beide als **Beta** markiert, weil sie noch nicht vollständig getestet sind. Prüfe die Dateien, bevor du sie importierst.
 
 Die Dateien landen bei jedem Lauf in einem neuen Ordner unter `%APPDATA%\ADBHelper\scans`. Klicke nach dem Scan auf der Kachel auf **Exportpfad kopieren** und füge den Pfad im Explorer ein.
 

@@ -91,3 +91,18 @@ Schlägt ein Schritt fehl, läuft die Daily weiter. ADBHelper schreibt den Fehle
 Ganz anhalten tut die Daily weiterhin, wenn du **Stop** drückst, wenn das Gerät nach den Wiederverbindungsversuchen nicht erreichbar bleibt oder wenn sich das Spiel nicht neu starten lässt.
 
 Du kannst die Daily auch vom Handy aus starten und stoppen. Siehe [Fernsteuerung](Fernsteuerung).
+
+## Eigene Routinen
+
+Neben der Daily kannst du eigene Routinen anlegen, zum Beispiel eine kurze für den Abend. Sie stehen in der Kachel **Meine Routinen** auf dem Dashboard.
+
+1. Klicke auf **Neue Routine**. Sie heißt zuerst **Routine 1**.
+2. Gib im Fenster **Eigene Routine** einen **Namen** ein und füge Schritte aus **Belohnungen**, **Helden** und **Shop** hinzu, genau wie bei der Daily. Jeden Schritt gibt es nur einmal.
+3. Schließe das Fenster. Die Routine wird automatisch gespeichert.
+4. Klicke neben der Routine auf **Starten**.
+
+- Kämpfe können nicht Teil einer eigenen Routine sein; sie bleiben in der Daily-Routine.
+- **Diamanten-Sanduhren** und **Emporium-Einkäufe** haben in jeder Routine ihr eigenes Budget.
+- Du kannst bis zu 10 Routinen anlegen. Das **Zahnrad** neben einer Routine öffnet sie wieder; **Routine löschen** entfernt sie nach einer Rückfrage.
+- Während eine eigene Routine läuft, zeigt die Kachel ihren Namen und den Schritt, zum Beispiel **Abend · Schritt 2/4**.
+- Mit eingeschalteter [Fernsteuerung](Fernsteuerung) kannst du eigene Routinen auch vom Handy aus starten, ändern und anlegen.

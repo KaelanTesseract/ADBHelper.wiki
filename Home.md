@@ -8,7 +8,7 @@
 
 ADBHelper plays the everyday parts of **AFK Journey** for you. It runs on your Windows PC and controls the game on an Android emulator or phone through ADB. It works best with [MuMu Player](https://www.mumuplayer.com/installation/). You pick what it should do, press **Start**, and watch the counters go up. Besides that, it shows your heroes in the **Hero Box** and helps you plan teams in the **Comp Builder**. With **Remote control** you can start and stop it from your phone.
 
-This guide describes **version 0.8.0**.
+This guide describes **version 0.8.3**.
 
 ![ADBHelper dashboard](images/dashboard-en.png)
 
@@ -17,7 +17,7 @@ This guide describes **version 0.8.0**.
 1. [Install and update](Install-and-Update): download, install, updates, uninstall.
 2. [Getting started](Getting-Started): connect the emulator and run your first action.
 3. [Actions](Actions): what every action on the dashboard does and how to set it up.
-4. [Daily routine](Daily-Routine): run many actions in a row with one click.
+4. [Daily routine](Daily-Routine): run many actions in a row with one click, and build your own routines.
 
 ## More pages
 

@@ -10,7 +10,7 @@ These four actions use the team settings below.
 
 | Action | What it does |
 | --- | --- |
-| **AFK Stages** | Pushes normal stages, Season stages, or both. When both are selected, Season stages run first. |
+| **AFK Stages** | Pushes normal stages, Season stages, or both. When both are selected, Season stages run first. If you have finished the normal stages, it starts the Season stages through the **Phantimal Challenge** button and reports the normal stages as completed. If the next suggested team cannot be opened, it reopens the stage and continues with the next team (at most twice per stage). |
 | **Season Legend Trial** | Pushes the faction towers you selected, in the order Lightbearer, Wilder, Graveborn, Mauler. Towers that are closed today are skipped. When no team clears the next floor, that tower ends and the next selected tower starts. |
 | **Union Campaign** | Pushes the guild campaign floors. You need to be in a guild and the campaign must be unlocked. |
 | **Dura's Trials** | Fights once when the selected stage shows **Battle**. If you switch on **Run daily sweeps when Sweep is available**, it uses the daily sweeps (up to six at a time) after checking the amount and the token cost. |
@@ -44,7 +44,9 @@ These actions always use the team you set up in the game.
 | Action | Page |
 | --- | --- |
 | **Daily** | Runs your saved routine. See [Daily routine](Daily-Routine). |
-| **AFKJ Tracker Scan**, **Guild Manager Scan** | See [Scanners](Scanners). |
+| **Forge Equipment** | Goes through all six classes in the Resonating Hall equipment view. It recycles old equipment when **Recycle** is shown, forges every item that shows **Forge** to the maximum forging level and equips it. When gold or crystals run out, it continues with the next class. The counter shows **ITEMS FORGED**. |
+| **My routines** | Your own routines next to Daily. See [Daily routine](Daily-Routine#custom-routines). |
+| **AFKJ Tracker Scan**, **Guild Manager Scan** | Marked **Beta**. See [Scanners](Scanners). |
 | **Fishing** | Preview. See [Fishing](Fishing). |
 
 ## Steps that only exist in the Daily routine
