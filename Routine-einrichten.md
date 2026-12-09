@@ -101,6 +101,8 @@ Neben der Daily kannst du eigene Routinen anlegen, zum Beispiel eine kurze für 
 3. Schließe das Fenster. Die Routine wird automatisch gespeichert.
 4. Klicke neben der Routine auf **Starten**.
 
+![Das Fenster Eigene Routine](images/custom-routine-de.png)
+
 - Kämpfe können nicht Teil einer eigenen Routine sein; sie bleiben in der Daily-Routine.
 - **Diamanten-Sanduhren** und **Emporium-Einkäufe** haben in jeder Routine ihr eigenes Budget.
 - Du kannst bis zu 10 Routinen anlegen. Das **Zahnrad** neben einer Routine öffnet sie wieder; **Routine löschen** entfernt sie nach einer Rückfrage.

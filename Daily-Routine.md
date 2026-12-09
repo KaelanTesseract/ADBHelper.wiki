@@ -101,6 +101,8 @@ Besides Daily you can build your own routines, for example a short one for the e
 3. Close the window. The routine is saved automatically.
 4. Click **Start** next to the routine.
 
+![The Custom routine window](images/custom-routine-en.png)
+
 - Battles cannot be part of a custom routine; they stay in the Daily.
 - **Diamond hourglasses** and **Emporium purchases** have their own budgets in each routine.
 - You can keep up to 10 routines. The **gear** next to a routine opens it again; **Delete routine** removes it after a question.

@@ -49,6 +49,8 @@ These actions always use the team you set up in the game.
 | **AFKJ Tracker Scan**, **Guild Manager Scan** | Marked **Beta**. See [Scanners](Scanners). |
 | **Fishing** | Preview. See [Fishing](Fishing). |
 
+![The Forge Equipment card](images/forge-card-en.png)
+
 ## Steps that only exist in the Daily routine
 
 Rewards, heroes and shop are steps inside the Daily routine, not cards of their own. They are listed on the [Daily routine](Daily-Routine#available-steps) page.

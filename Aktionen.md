@@ -49,6 +49,8 @@ Diese Aktionen nutzen immer das Team, das du im Spiel eingestellt hast.
 | **AFKJ Tracker Scan**, **Guild Manager Scan** | Als **Beta** markiert. Siehe [Scanner](Scanner). |
 | **Angeln** | Vorschau. Siehe [Angeln](Angeln). |
 
+![Die Kachel Ausrüstung schmieden](images/forge-card-de.png)
+
 ## Schritte, die es nur in der Daily-Routine gibt
 
 Belohnungen, Helden und Shop sind Schritte innerhalb der Daily-Routine, keine eigenen Kacheln. Sie stehen auf der Seite [Routine einrichten](Routine-einrichten#verfügbare-schritte).
